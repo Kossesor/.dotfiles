@@ -3,13 +3,16 @@ ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
 
 # Vars
 export PATH=$PATH:$HOME/.spicetify
-export MANGOHUD=1
-export MANGOHUD_DLSYM=1
+#export MANGOHUD=1
+#export MANGOHUD_DLSYM=1
 export PATH="$HOME/.local/bin:$PATH"
 export EDITOR="nvim"
 
 export PATH=$PATH:/home/kosse/.spicetify
 export pcmac="9C:6B:00:B9:5C:82"
+
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
 
 # Add POSH catppuccin theme
 eval "$(oh-my-posh init zsh --config ~/.catppuccin_mocha.omp.json)"
@@ -168,3 +171,13 @@ alias SDK='[[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/
 
 
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
+
+# Prefer the newer system-wide Codex CLI over the stale Homebrew-prefix copy.
+export PATH="/usr/local/bin:$PATH"
+
+# bun completions
+[ -s "/home/kosse/.bun/_bun" ] && source "/home/kosse/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
