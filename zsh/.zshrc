@@ -134,7 +134,7 @@ alias untar="tar -zxvf"
 alias cpwd="pwd && pwd | xclip -selection clipboard"
 # Flatpak
 alias fl="flatpak"
-alias fli="flatpak install --noninteractive -y flathub"
+alias fli="flatpak install --noninteractive -y --user flathub"
 alias flr="flatpak remove --noninteractive -y"
 alias fll="flatpak list"
 alias fls="flatpak search"
